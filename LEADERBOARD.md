@@ -1,6 +1,6 @@
 # 🏆 Contributions Leaderboard
 
-> Last updated: 2026-12-17
+> Last updated: 2026-12-18
 
 | Rank | Avatar | Username | Total | Commits | Pull Requests | Issues | Reviews | Docs |
 |------|--------|----------|------:|--------:|--------------:|-------:|--------:|-----:|
@@ -18,10 +18,11 @@
 | 12. | <img src="https://avatars.githubusercontent.com/u/170360466?v=4" width="32" height="32" alt="qasimio" /> | [@qasimio](https://github.com/qasimio) | **2** | 1 | 0 | 0 | 0 | 1 |
 | 13. | <img src="https://avatars.githubusercontent.com/u/74386189?v=4" width="32" height="32" alt="ajm19826" /> | [@ajm19826](https://github.com/ajm19826) | **2** | 1 | 0 | 0 | 0 | 1 |
 | 14. | <img src="https://avatars.githubusercontent.com/u/8755484?v=4" width="32" height="32" alt="kriptoburak" /> | [@kriptoburak](https://github.com/kriptoburak) | **2** | 1 | 0 | 0 | 0 | 1 |
-| 15. | <img src="https://avatars.githubusercontent.com/u/188927433?v=4" width="32" height="32" alt="Cgun-art" /> | [@Cgun-art](https://github.com/Cgun-art) | **1** | 0 | 0 | 1 | 0 | 0 |
-| 16. | <img src="https://avatars.githubusercontent.com/u/259840505?v=4" width="32" height="32" alt="Abrebrix" /> | [@Abrebrix](https://github.com/Abrebrix) | **1** | 0 | 1 | 0 | 0 | 0 |
-| 17. | <img src="https://avatars.githubusercontent.com/u/33540416?v=4" width="32" height="32" alt="LogicMason5" /> | [@LogicMason5](https://github.com/LogicMason5) | **1** | 0 | 0 | 1 | 0 | 0 |
-| 18. | <img src="https://avatars.githubusercontent.com/u/277070735?v=4" width="32" height="32" alt="EimanTahir027" /> | [@EimanTahir027](https://github.com/EimanTahir027) | **1** | 0 | 0 | 1 | 0 | 0 |
-| 19. | <img src="https://avatars.githubusercontent.com/u/308216451?v=4" width="32" height="32" alt="tancoai" /> | [@tancoai](https://github.com/tancoai) | **1** | 0 | 0 | 1 | 0 | 0 |
+| 15. | <img src="https://avatars.githubusercontent.com/u/180538724?v=4" width="32" height="32" alt="MANOJCHINI" /> | [@MANOJCHINI](https://github.com/MANOJCHINI) | **2** | 1 | 0 | 0 | 0 | 1 |
+| 16. | <img src="https://avatars.githubusercontent.com/u/188927433?v=4" width="32" height="32" alt="Cgun-art" /> | [@Cgun-art](https://github.com/Cgun-art) | **1** | 0 | 0 | 1 | 0 | 0 |
+| 17. | <img src="https://avatars.githubusercontent.com/u/259840505?v=4" width="32" height="32" alt="Abrebrix" /> | [@Abrebrix](https://github.com/Abrebrix) | **1** | 0 | 1 | 0 | 0 | 0 |
+| 18. | <img src="https://avatars.githubusercontent.com/u/33540416?v=4" width="32" height="32" alt="LogicMason5" /> | [@LogicMason5](https://github.com/LogicMason5) | **1** | 0 | 0 | 1 | 0 | 0 |
+| 19. | <img src="https://avatars.githubusercontent.com/u/277070735?v=4" width="32" height="32" alt="EimanTahir027" /> | [@EimanTahir027](https://github.com/EimanTahir027) | **1** | 0 | 0 | 1 | 0 | 0 |
+| 20. | <img src="https://avatars.githubusercontent.com/u/308216451?v=4" width="32" height="32" alt="tancoai" /> | [@tancoai](https://github.com/tancoai) | **1** | 0 | 0 | 1 | 0 | 0 |
 
 _Generated automatically by the [leaderboard workflow](.github/workflows/leaderboard.yml)._
